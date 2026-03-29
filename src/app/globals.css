@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-void: #f2f2f0;
+  --color-charcoal: #e0e0de;
+  --color-concrete: #6b6b66;
+  --color-chalk: #0f0f0e;
+  --color-acid: #a3a39e;
+  --color-hazard: #ff3333;
+
+  --font-sans: var(--font-inter), sans-serif;
+  --font-heading: var(--font-space-grotesk), sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-void text-chalk font-sans selection:bg-chalk selection:text-void overflow-x-hidden;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-void;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-charcoal rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-concrete;
+  }
+}
